@@ -1,0 +1,34 @@
+.header {
+  height: 6rem;
+  width: 100vw;
+  background-color: rgb(231, 197, 184);
+  position: absolute;
+  display: flex;
+  justify-content: space-between;
+  color: rgb(35, 34, 34);
+}
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  padding-left: 1rem;
+  margin-left: 2.2rem;
+  display: flex;
+  align-items: center;
+}
+.header-detail {
+  height: 100%;
+  width: 25%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: lighter;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin-right: 2.5rem;
+}
+.header-detail a {
+  text-decoration: none;
+  color: rgb(35, 34, 34);
+  font-weight: bold;
+}
